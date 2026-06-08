@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+page.html
+css.css
+index_source.html
+.DS_Store

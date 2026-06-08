@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tinder Checker — Free online tool to check Tinder username status, account health, profile photos, age, and registration date instantly."
+    />
+    <title>Tinder Checker — Free Account Status Tool</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-mesh" aria-hidden="true"></div>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="brand">
+          <span class="brand-icon"><i class="fa-solid fa-fire"></i></span>
+          <span class="brand-text">Tinder Checker</span>
+        </a>
+        <div class="nav-links">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#checker" class="nav-link active">Checker</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="#history" class="nav-link">History</a>
+        </div>
+        <a href="#checker" class="nav-cta">Check Now</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <i class="fa-solid fa-bolt"></i> 100% Free &amp; Instant
+        </div>
+        <h1>The Most Powerful<br /><span class="gradient-text">Tinder Account Checker</span></h1>
+        <p class="hero-sub">
+          Enter any Tinder username and get a full account report in seconds —
+          profile status, ban detection, photos, age, and registration date.
+          No login required.
+        </p>
+        <div class="hero-actions">
+          <a href="#checker" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-search"></i> Start Checking
+          </a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg">
+            <i class="fa-solid fa-circle-info"></i> Learn More
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Ban &amp; shadowban detection</span>
+          </div>
+          <div class="stat-pill">
+            <i class="fa-solid fa-images"></i>
+            <span>Full photo gallery</span>
+          </div>
+          <div class="stat-pill">
+            <i class="fa-solid fa-gauge-high"></i>
+            <span>Results in under 5 sec</span>
+          </div>
+          <div class="stat-pill">
+            <i class="fa-solid fa-lock"></i>
+            <span>No account needed</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="container features-section">
+      <div class="section-head">
+        <h2>Why Use <span class="gradient-text">Tinder Checker</span>?</h2>
+        <p>Everything you need to verify any Tinder account — in one place.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon pink"><i class="fa-solid fa-user-check"></i></div>
+          <h3>Username Verification</h3>
+          <p>Instantly confirm whether a Tinder username exists or has been removed from the platform.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple"><i class="fa-solid fa-ban"></i></div>
+          <h3>Ban &amp; Limit Detection</h3>
+          <p>Detect banned, shadowbanned, or rate-limited accounts that can no longer match with others.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon coral"><i class="fa-solid fa-camera"></i></div>
+          <h3>Photo Preview</h3>
+          <p>View all profile photos in a beautiful gallery with full-screen zoom — no Tinder app needed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon blue"><i class="fa-solid fa-calendar-days"></i></div>
+          <h3>Account Age Analysis</h3>
+          <p>See registration date with smart color coding — spot fresh accounts vs. established profiles.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon green"><i class="fa-solid fa-id-card"></i></div>
+          <h3>Profile Details</h3>
+          <p>Get name, age, birth date, and full registration history in a clean, readable format.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon amber"><i class="fa-solid fa-clock-rotate-left"></i></div>
+          <h3>Session History</h3>
+          <p>Keep track of your last 5 checks in a session — compare results side by side.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checker tool -->
+    <main id="checker" class="container checker-section">
+      <div class="section-head">
+        <h2>Run a <span class="gradient-text">Live Check</span></h2>
+        <p>Type any Tinder username below and hit Start Check.</p>
+      </div>
+
+      <div class="checker-grid">
+        <section class="panel lookup-panel">
+          <div class="panel-header">
+            <div class="panel-icon pink"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div>
+              <h2>Account Lookup</h2>
+              <p>Enter a Tinder username to begin</p>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="usernameInput">Tinder Username</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-at input-icon"></i>
+              <input
+                id="usernameInput"
+                type="text"
+                placeholder="e.g. johndoe"
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button id="checkBtn" class="btn btn-primary">
+              <i class="fa-solid fa-search"></i>
+              <span>Start Check</span>
+            </button>
+            <button id="clearBtn" class="btn btn-ghost">
+              <i class="fa-solid fa-trash-can"></i>
+              <span>Clear</span>
+            </button>
+            <button id="openBtn" class="btn btn-outline">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span>Open Profile</span>
+            </button>
+          </div>
+
+          <div class="tip-box">
+            <i class="fa-solid fa-lightbulb"></i>
+            <span>Press <kbd>Enter</kbd> to run a check instantly</span>
+          </div>
+        </section>
+
+        <section class="panel results-panel" id="resultsPanel">
+          <div class="panel-header">
+            <div class="panel-icon purple"><i class="fa-solid fa-chart-pie"></i></div>
+            <div>
+              <h2>Detection Result</h2>
+              <p id="resultSubtitle">Waiting for input…</p>
+            </div>
+          </div>
+
+          <div id="emptyState" class="empty-state">
+            <div class="empty-icon">
+              <i class="fa-solid fa-user-secret"></i>
+            </div>
+            <h3>Ready to Analyze</h3>
+            <p>Type a username and hit <strong>Start Check</strong> to see live results here.</p>
+          </div>
+
+          <div id="loadingState" class="loading-state hidden">
+            <div class="spinner"></div>
+            <p>Scanning account signals…</p>
+            <div class="skeleton-grid">
+              <div class="skeleton sk-bar"></div>
+              <div class="skeleton sk-bar short"></div>
+              <div class="skeleton sk-field"></div>
+              <div class="skeleton sk-field"></div>
+            </div>
+          </div>
+
+          <div id="resultContent" class="result-content hidden">
+            <div class="status-cards">
+              <div class="status-card">
+                <span class="status-label"><i class="fa-solid fa-user-check"></i> User Status</span>
+                <div id="userStatus" class="badge neutral">—</div>
+              </div>
+              <div class="status-card">
+                <span class="status-label"><i class="fa-solid fa-shield"></i> Account Status</span>
+                <div id="accountStatus" class="badge neutral">—</div>
+              </div>
+            </div>
+
+            <div class="detail-section">
+              <h3><i class="fa-solid fa-id-card"></i> Profile Details</h3>
+              <div class="detail-grid">
+                <div class="detail-field">
+                  <label for="nameInput"><i class="fa-solid fa-signature"></i> Name</label>
+                  <input id="nameInput" type="text" readonly placeholder="—" />
+                </div>
+                <div class="detail-field">
+                  <label for="ageInput"><i class="fa-solid fa-cake-candles"></i> Age</label>
+                  <input id="ageInput" type="text" readonly placeholder="—" />
+                </div>
+                <div class="detail-field">
+                  <label for="birthInput"><i class="fa-solid fa-gift"></i> Birth Date</label>
+                  <input id="birthInput" type="text" readonly placeholder="—" />
+                </div>
+                <div class="detail-field">
+                  <label for="regInput"><i class="fa-solid fa-calendar-plus"></i> Registration Date</label>
+                  <input id="regInput" type="text" readonly placeholder="—" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel photo-panel" id="photoPanel">
+        <div class="panel-header">
+          <div class="panel-icon coral"><i class="fa-solid fa-camera"></i></div>
+          <div>
+            <h2>Profile Photos</h2>
+            <p id="photoSubtitle">No photos loaded yet</p>
+          </div>
+        </div>
+        <div id="photoGallery" class="photo-gallery empty">
+          <div class="photo-empty">
+            <i class="fa-regular fa-image"></i>
+            <span>Photos will appear here after a successful check</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="container how-section">
+      <div class="section-head">
+        <h2>How It <span class="gradient-text">Works</span></h2>
+        <p>Three simple steps to get a full account report.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Enter Username</h3>
+          <p>Type the Tinder username you want to check — the part after <strong>@</strong> in their profile link.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Run the Check</h3>
+          <p>Click <strong>Start Check</strong> and our engine scans the account in real time — usually under 5 seconds.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Read the Report</h3>
+          <p>Get a full breakdown: status, ban state, profile info, photos, and registration age — all in English.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="container faq-section">
+      <div class="section-head">
+        <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Is Tinder Checker free to use?</summary>
+          <p>Yes, completely free. No sign-up, no credit card, no Tinder account required.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What does "Account Status: Normal" mean?</summary>
+          <p>The account is active and can match with other users normally. It is not banned or rate-limited.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What does "Banned / Limited" mean?</summary>
+          <p>The account exists but has been restricted — it cannot match with others. This is often called a shadowban or rate limit.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I find someone's Tinder username?</summary>
+          <p>Open their Tinder profile link — it looks like <code>tinder.com/@username</code>. The part after @ is what you enter here.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my search history saved?</summary>
+          <p>No. History is stored only in your current browser session and is cleared when you close the tab.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- History -->
+    <section id="history" class="container history-section">
+      <div class="panel history-panel">
+        <div class="panel-header">
+          <div class="panel-icon blue"><i class="fa-solid fa-clock-rotate-left"></i></div>
+          <div>
+            <h2>Recent Checks</h2>
+            <p>Last 5 lookups from this session</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Username</th>
+                <th>User Status</th>
+                <th>Account Status</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Registered</th>
+                <th>Photos</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody">
+              <tr class="history-empty-row">
+                <td colspan="7">No checks yet — run your first lookup above.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA banner -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <h2>Ready to check a Tinder account?</h2>
+        <p>Free, instant, and no login required.</p>
+        <a href="#checker" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-fire"></i> Start Now — It's Free
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mini"><i class="fa-solid fa-fire"></i> Tinder Checker</span>
+          <p>Free online Tinder account status tool. Not affiliated with Tinder or Match Group.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#checker">Checker</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>&copy; 2026 Tinder Checker. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightboxImg" src="" alt="Profile photo preview" />
+    </div>
+
+    <div id="toast" class="toast hidden" role="alert"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
